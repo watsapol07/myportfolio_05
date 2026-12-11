@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="My Portfolio" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Grape+Nuts&family=Michroma&family=Silkscreen:wght@400;700&family=Syne+Mono&family=Turret+Road:wght@200;300;400;500;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="browser">
+        <nav class="navbar">
+            <div class="logo">My Portfolio</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About us</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+        <!--Hero Section-->
+        <section class="hero" id="home">
+            <div class="profile-icon">
+                <div class="head"></div>
+                <div class="body"></div>
+                <img src="images/F1pG.jpg">
+            </div>
+            <div class="hero-text">
+                <h1>สวัสดี! ยินดีต้อนรับ</h1>
+                <p>ผมกำลังเรียนเขียนเว็บ</p>
+                <p>เเละนี่คือพอร์ตโฟลิโอของผม</p>
+            </div>
+        </section>
+
+         <!-----Projects Section----->
+        <section class="project">
+            <h2>ผลงานของผม</h2>
+            <div class="project-container">
+                <div class="project-card">
+                    <div class="project-image project-one">Project1</div>
+                    <div class="description">
+                        <span class="line line-long"></span>
+                        <span class="line line-short"></span>
+                    </div>
+                 </div>
+
+
+                    <div class="project-card">
+                        <div class="project-image project-two">Project2</div>
+                        <div class="description">
+                            <span class="line line-long"></span>
+                            <span class="line line-short"></span>
+                        </div>
+                     </div>
+
+                        <div class="project-card">
+                            <div class="project-image project-three">Project3</div>
+                            <div class="description">
+                                <span class="line line-long"></span>
+                                <span class="line line-short"></span>
+
+                            </div>
+                        </div>
+        </section>
+
+        <!----Contact Section----->
+        <section class="contact" id="contact">
+            <div class="contact-card">
+                <h2>ติดต่อฉัน</h2>
+                <p>ส่งข้อความหาผมได้เลย</p>
+            </div>
+            <form class="contact-form" onsubmit="sendMessage(event)">
+                <input type="text" id="name" placeholder="ชื่อของคุณ" required>
+                <textarea id="message" placeholder="ข้อความถึงผม..." required></textarea>
+                <button type="submit">ส่งข้อความ</button>
+            </form>>
+        </section>
+    </div>
+
+<script>
+    function sendMessage(event) {
+        event.preventDefault();
+        const name = document.getElementById('name').value;
+        alert("ขอบคุณคุณ "+name+" ที่ส่งข้อความถึงผม!");
+        event.target.reset();
+    }
+</script>
+</body>
+</html>

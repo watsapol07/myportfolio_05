@@ -1,0 +1,269 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+\* กำหนดรูปเเบบของหน้าเว็บไซร์ */
+body {
+    font-family: "Syne Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+    background-color: #fbff08;
+    
+}
+
+.browser{
+    max-width: 2000px;
+    margin:  auto;
+    background: #00f535;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 10);
+
+}
+
+.navbar {
+    background: #ec7272;
+    padding: 25px 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00ff0d;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 25px;
+    color: #a6ff02;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff0bc2;
+}
+
+.hero {
+    background: #f3afaf;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 60px;
+    display: flex;
+    min-height: 240px;
+}
+
+.profile-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: #d7fd00;
+    border: 1px solid #9706f8fd;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.head {
+    width: 48px;
+    height: 48px;
+    background: #ff9900fd;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+    left: 75px;
+    
+}
+
+.body {
+    width: 120px;
+    height: 120px;
+    background: #ff9900fd;
+    border-radius: 60px 60px 0 0;
+    position: absolute;
+    bottom: 0;
+    left: 40px;
+    
+}
+
+.hero-text h1{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+
+.hero-text p{
+    font-size: 25px;
+    color: #e73535;
+    line-height: 1.5;
+}
+
+
+/*-----Project Section-----*/
+
+.project {
+    padding: 15px 48px 55px;
+    background: #ff8a03;
+
+}
+
+.project h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #06c000;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 
+    1fr);
+    gap: 40px;
+}
+
+.project-card {
+    background: #23ebc9;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    transition: 0.5s;/*ความเร็วการเคลื่อนไหวของกล่องในการคลิก*/
+}
+
+.project-card:hover{
+    transform: translatey(-10px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 1.2);
+}
+
+.project-image {
+    height: 100px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.project-one{
+    background: #ffe3e3;
+    color: #ec7272;
+}
+
+.project-two{
+    background: #ec5454;
+    color: #ffffff;
+}
+
+.project-three{
+    background: #e076ee;
+    color: #df00f3;
+}
+
+.description{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.line{
+    height: 13px;
+    background: #1baf65;
+    border-radius: 10px;
+}
+
+.line-long{
+    width: 90%;
+}
+
+.line-short{
+    width: 55%;
+}
+
+/*-----Contact Section-----*/
+.contact {
+    background: #f3afaf;
+    padding: 40px 80px 30px;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+}
+
+.contact-text h2{
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.contact-text p{
+    font-size: 20px;
+    color: #002fff;
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #9d01c4;
+    border-radius: 7px;
+    font-size: 20px;
+    outline: none;
+    background: #ff7979;
+}
+
+.contact-form input{
+    height: 55px;
+}
+
+.contact-form textarea{
+    height: 100px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #2600ff;
+}
+
+.contact-form button{
+    width: 150px;
+    padding: 8px;
+    border: none;
+    border-radius: 15px;
+    background: #00ff0d;
+    color: #000000;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    background: #ff0bc2;
+    color: #ffffff;
+}
